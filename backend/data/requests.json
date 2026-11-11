@@ -1,0 +1,44 @@
+[
+    {
+        "id": "6884b640-1d37-4039-b00e-d37ebd13ad96",
+        "buyerId": "1fa32049-d530-4055-8505-bd3a88e01527",
+        "buyerName": "chayma",
+        "requiredQuantity": 1000,
+        "requiredWaterQuality": "Tertiary Treated",
+        "minimumPh": 6.5,
+        "maximumPh": 8.5,
+        "maximumTds": 500,
+        "maximumConductivity": 1000,
+        "location": "tunisia",
+        "maximumPricePerM3": 500,
+        "maximumTransportationCost": 30,
+        "createdAt": "2026-11-08T23:18:42.895Z",
+        "updatedAt": "2026-11-08T23:18:42.895Z",
+        "hedera": {
+            "transactionId": "0.0.11357556@1794179917.873858643",
+            "sequenceNumber": "11"
+        },
+        "hederaTopicUrl": "https://hashscan.io/testnet/topic/0.0.11365053"
+    },
+    {
+        "id": "a866ec83-b104-48ce-b2ce-0a76207ee41a",
+        "buyerId": "b1896e38-50c0-46f9-8887-4c1a89698ee7",
+        "buyerName": "oniverse",
+        "requiredQuantity": 1000,
+        "requiredWaterQuality": "Tertiary Treated",
+        "minimumPh": 6.5,
+        "maximumPh": 8.5,
+        "maximumTds": 500,
+        "maximumConductivity": 1000,
+        "location": "tunisia",
+        "maximumPricePerM3": 300,
+        "maximumTransportationCost": 30,
+        "createdAt": "2026-11-10T16:19:02.002Z",
+        "updatedAt": "2026-11-10T16:19:02.002Z",
+        "hedera": {
+            "transactionId": "0.0.11357556@1794327534.923839992",
+            "sequenceNumber": "15"
+        },
+        "hederaTopicUrl": "https://hashscan.io/testnet/topic/0.0.11365053"
+    }
+]

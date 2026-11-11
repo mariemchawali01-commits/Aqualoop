@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaLoop Tunisia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>AquaLoop Tunisia</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#sectors">Sectors</a>
+            <a href="#register">Register Company</a>
+            <a href="#login">Login</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section id="home">
+            <h2>Smart Water Reuse for a Sustainable Future</h2>
+
+            <p>
+                Connecting treated water suppliers with businesses
+                looking for sustainable water solutions.
+            </p>
+
+            <p>
+                Starting with Data Centers, expanding to multiple sectors.
+            </p>
+
+            <button type="button" id="startButton">
+                Explore AquaLoop
+            </button>
+
+            <p id="message"></p>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <h2>About AquaLoop</h2>
+
+            <p>
+                AquaLoop is a smart platform that connects treated water
+                suppliers with businesses that need alternative water resources.
+            </p>
+
+            <p>
+                Our goal is to reduce freshwater consumption by promoting
+                treated water reuse through smart matching and reliable traceability.
+            </p>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section id="how-it-works">
+            <h2>How AquaLoop Works</h2>
+
+            <div class="role-container">
+
+                <div class="role-card">
+                    <h3>Water Suppliers</h3>
+                    <p>
+                        Companies that provide treated water and publish
+                        information about its quantity, location and quality.
+                    </p>
+                    <p>Price: Price per m³</p>
+                </div>
+
+                <div class="role-card">
+                    <h3>AquaLoop Matching</h3>
+                    <p>
+                        The platform compares water quality, technical
+                        compatibility (pH, TDS and conductivity), quantity,
+                        location and distance, price per m³,
+                        and transportation costs.
+                    </p>
+                </div>
+
+                <div class="role-card">
+                    <h3>Water Buyers</h3>
+                    <p>
+                        Businesses that need treated water for cooling
+                        or other suitable industrial uses.
+                    </p>
+                    <p>Maximum Budget: Budget per m³</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTORS -->
+        <section id="sectors">
+            <h2>Our Target Sectors</h2>
+
+            <p>
+                AquaLoop is designed to serve different sectors.
+                Our first application focuses on Data Centers.
+            </p>
+
+            <div class="sector-container">
+
+                <div class="sector-card active-sector">
+                    <h3>Data Centers</h3>
+                    <p>
+                        Finding suitable treated water for data center
+                        cooling systems.
+                    </p>
+                    <span>Initial Focus</span>
+                </div>
+
+                <div class="sector-card">
+                    <h3>Agriculture</h3>
+                    <p>
+                        Supporting suitable treated water reuse for irrigation.
+                    </p>
+                    <span>Future Expansion</span>
+                </div>
+
+                <div class="sector-card">
+                    <h3>Industries</h3>
+                    <p>
+                        Promoting treated water reuse in industrial processes.
+                    </p>
+                    <span>Future Expansion</span>
+                </div>
+
+                <div class="sector-card">
+                    <h3>Commercial Buildings</h3>
+                    <p>
+                        Exploring water reuse for suitable building systems.
+                    </p>
+                    <span>Future Expansion</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- COMPANY REGISTRATION -->
+        <section id="register">
+            <h2>Register Your Company</h2>
+
+            <p>
+                Join AquaLoop Tunisia and become part of the water reuse ecosystem.
+            </p>
+
+            <form id="registrationForm" novalidate>
+
+                <label for="companyName">Company Name</label>
+                <input
+                    type="text"
+                    id="companyName"
+                    name="companyName"
+                    placeholder="Enter company name"
+                    minlength="2"
+                    maxlength="100"
+                    autocomplete="organization"
+                    required
+                >
+                <small class="field-error" id="companyNameError"></small>
+
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="company@example.com"
+                    maxlength="254"
+                    autocomplete="email"
+                    required
+                >
+                <small class="field-error" id="emailError"></small>
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Create a strong password"
+                    minlength="8"
+                    maxlength="64"
+                    autocomplete="new-password"
+                    required
+                >
+
+                <small class="password-rules">
+                    Password requirements:
+                    <br>• At least 8 characters
+                    <br>• One uppercase letter (A-Z)
+                    <br>• One lowercase letter (a-z)
+                    <br>• One number (0-9)
+                    <br>• One special character (@, #, !...)
+                </small>
+
+                <small class="field-error" id="passwordError"></small>
+
+                <label for="location">Company Location</label>
+                <input
+                    type="text"
+                    id="location"
+                    name="location"
+                    placeholder="City, Tunisia (e.g. Beja)"
+                    minlength="2"
+                    maxlength="100"
+                    autocomplete="address-level2"
+                    required
+                >
+                <small class="field-error" id="locationError"></small>
+
+                <label for="industryType">Industry Type</label>
+                <select id="industryType" name="industryType" required>
+                    <option value="">Select industry</option>
+                    <option value="Data Center">Data Center</option>
+                    <option value="Water Treatment">Water Treatment</option>
+                    <option value="Agriculture">Agriculture</option>
+                    <option value="Industry">Industry</option>
+                    <option value="Commercial Buildings">Commercial Buildings</option>
+                    <option value="Other">Other</option>
+                </select>
+                <small class="field-error" id="industryTypeError"></small>
+
+                <label for="accountType">Account Type</label>
+                <select id="accountType" name="accountType" required>
+                    <option value="">Select account type</option>
+                    <option value="Water Supplier">Water Supplier</option>
+                    <option value="Water Buyer">Water Buyer</option>
+                </select>
+                <small class="field-error" id="accountTypeError"></small>
+
+                <button type="submit" id="registerButton">
+                    Register Company
+                </button>
+
+                <p id="registrationMessage" role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+        <!-- COMPANY LOGIN -->
+        <section id="login">
+            <h2>Company Login</h2>
+
+            <p>
+                Log in to access your AquaLoop company account.
+            </p>
+
+            <form id="loginForm" novalidate>
+
+                <label for="loginEmail">Email</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    name="loginEmail"
+                    placeholder="company@example.com"
+                    autocomplete="username"
+                    required
+                >
+                <small class="field-error" id="loginEmailError"></small>
+
+                <label for="loginPassword">Password</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    name="loginPassword"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+                <small class="field-error" id="loginPasswordError"></small>
+
+                <button type="submit" id="loginButton">
+                    Login
+                </button>
+
+                <p id="loginMessage" role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+        <!-- COMPANY DASHBOARD -->
+        <section id="dashboard" hidden>
+
+            <h2 id="dashboardTitle">Company Dashboard</h2>
+            <p id="dashboardWelcome"></p>
+
+            <div class="dashboard-card">
+                <h3 id="dashboardRole"></h3>
+                <p id="dashboardDescription"></p>
+                <p id="dashboardCompany"></p>
+                <p id="dashboardLocation"></p>
+                <p id="dashboardIndustry"></p>
+            </div>
+
+            <!-- SUPPLIER DASHBOARD -->
+            <div id="supplierPanel" hidden>
+
+                <h2>Manage Water Offers</h2>
+
+                <p>
+                    Publish treated water available for other companies.
+                </p>
+
+                <form id="offerForm">
+
+                    <label for="waterType">Water Type</label>
+                    <select id="waterType" required>
+                        <option value="">Select water type</option>
+                        <option value="Treated Wastewater">Treated Wastewater</option>
+                        <option value="Recycled Water">Recycled Water</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="availableQuantity">
+                        Available Quantity (m³)
+                    </label>
+                    <input
+                        type="number"
+                        id="availableQuantity"
+                        min="1"
+                        step="0.01"
+                        required
+                    >
+
+                    <label for="waterQuality">Water Quality</label>
+                    <select id="waterQuality" required>
+                        <option value="">Select water quality</option>
+                        <option value="Secondary Treated">Secondary Treated</option>
+                        <option value="Tertiary Treated">Tertiary Treated</option>
+                        <option value="Advanced Treated">Advanced Treated</option>
+                    </select>
+
+                    <h3>Water Technical Characteristics</h3>
+
+                    <p>
+                        Enter the measured values from the available water analysis.
+                    </p>
+
+                    <label for="supplierPh">pH (0–14)</label>
+                    <input
+                        type="number"
+                        id="supplierPh"
+                        min="0"
+                        max="14"
+                        step="0.01"
+                        placeholder="Example: 7.2"
+                        required
+                    >
+
+                    <label for="supplierTds">TDS (mg/L)</label>
+                    <input
+                        type="number"
+                        id="supplierTds"
+                        min="0"
+                        step="0.01"
+                        placeholder="Example: 300"
+                        required
+                    >
+
+                    <label for="supplierConductivity">
+                        Conductivity (µS/cm)
+                    </label>
+                    <input
+                        type="number"
+                        id="supplierConductivity"
+                        min="0"
+                        step="0.01"
+                        placeholder="Example: 600"
+                        required
+                    >
+
+                    <label for="offerLocation">Water Source Location</label>
+                    <input
+                        type="text"
+                        id="offerLocation"
+                        placeholder="City, Tunisia (e.g. Beja)"
+                        required
+                    >
+
+                    <small>
+                        Use a recognized Tunisian city name to calculate approximate distance.
+                    </small>
+
+                    <label for="offerPrice">Price per m³ (TND)</label>
+                    <input
+                        type="number"
+                        id="offerPrice"
+                        min="0"
+                        step="0.001"
+                        required
+                    >
+
+                    <label for="supplierTransport">
+                        Transportation Cost (TND)
+                    </label>
+                    <input
+                        type="number"
+                        id="supplierTransport"
+                        min="0"
+                        step="0.001"
+                        required
+                    >
+
+                    <button type="submit">Publish Water Offer</button>
+                    <p id="offerMessage" role="status"></p>
+
+                </form>
+
+                <h3>My Water Offers</h3>
+                <div id="supplierOffers">
+                    <p>No offers published yet.</p>
+                </div>
+
+            </div>
+
+            <!-- BUYER DASHBOARD -->
+            <div id="buyerPanel" hidden>
+
+                <h2>Manage Water Requests</h2>
+
+                <p>
+                    Describe the treated water your company needs.
+                </p>
+
+                <form id="requestForm">
+
+                    <label for="requiredQuantity">
+                        Required Quantity (m³)
+                    </label>
+                    <input
+                        type="number"
+                        id="requiredQuantity"
+                        min="1"
+                        step="0.01"
+                        required
+                    >
+
+                    <label for="requiredWaterQuality">
+                        Required Water Quality
+                    </label>
+                    <select id="requiredWaterQuality" required>
+                        <option value="">Select required quality</option>
+                        <option value="Secondary Treated">Secondary Treated</option>
+                        <option value="Tertiary Treated">Tertiary Treated</option>
+                        <option value="Advanced Treated">Advanced Treated</option>
+                    </select>
+
+                    <h3>Required Technical Specifications</h3>
+
+                    <p>
+                        Define the technical limits that the water must satisfy.
+                    </p>
+
+                    <label for="minimumPh">Minimum pH</label>
+                    <input
+                        type="number"
+                        id="minimumPh"
+                        min="0"
+                        max="14"
+                        step="0.01"
+                        placeholder="Example: 6.5"
+                        required
+                    >
+
+                    <label for="maximumPh">Maximum pH</label>
+                    <input
+                        type="number"
+                        id="maximumPh"
+                        min="0"
+                        max="14"
+                        step="0.01"
+                        placeholder="Example: 8.5"
+                        required
+                    >
+
+                    <label for="maximumTds">Maximum TDS (mg/L)</label>
+                    <input
+                        type="number"
+                        id="maximumTds"
+                        min="0"
+                        step="0.01"
+                        placeholder="Example: 500"
+                        required
+                    >
+
+                    <label for="maximumConductivity">
+                        Maximum Conductivity (µS/cm)
+                    </label>
+                    <input
+                        type="number"
+                        id="maximumConductivity"
+                        min="0"
+                        step="0.01"
+                        placeholder="Example: 1000"
+                        required
+                    >
+
+                    <label for="requestLocation">Delivery Location</label>
+                    <input
+                        type="text"
+                        id="requestLocation"
+                        placeholder="City, Tunisia (e.g. Beja)"
+                        required
+                    >
+
+                    <small>
+                        Use a recognized Tunisian city name to calculate approximate distance.
+                    </small>
+
+                    <label for="maximumPrice">
+                        Maximum Price per m³ (TND)
+                    </label>
+                    <input
+                        type="number"
+                        id="maximumPrice"
+                        min="0"
+                        step="0.001"
+                        required
+                    >
+
+                    <label for="buyerTransport">
+                        Maximum Transportation Cost (TND)
+                    </label>
+                    <input
+                        type="number"
+                        id="buyerTransport"
+                        min="0"
+                        step="0.001"
+                        required
+                    >
+
+                    <button type="submit">Publish Water Request</button>
+                    <p id="requestMessage" role="status"></p>
+
+                </form>
+
+                <h3>My Water Requests</h3>
+                <div id="buyerRequests">
+                    <p>No requests published yet.</p>
+                </div>
+
+                <h3>Matching Water Offers</h3>
+                <div id="matchingOffers">
+                    <p>Matching offers will appear here.</p>
+                </div>
+
+            </div>
+
+            <button type="button" id="logoutButton">Logout</button>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <p>
+                Building a smarter and more sustainable water reuse ecosystem.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 AquaLoop Tunisia</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

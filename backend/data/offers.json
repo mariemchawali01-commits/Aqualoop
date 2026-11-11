@@ -1,0 +1,138 @@
+[
+    {
+        "id": "2f0b78bc-aa90-428a-acc9-d226544ebfd4",
+        "supplierId": "6474ef1a-a552-4f28-b631-69d5b25be6e4",
+        "supplierName": "fathi",
+        "waterType": "Recycled Water",
+        "availableQuantity": 5000,
+        "waterQuality": "Tertiary Treated",
+        "technicalCharacteristics": "7",
+        "location": "boussalem",
+        "pricePerM3": 1200,
+        "transportationCost": 40,
+        "createdAt": "2026-11-07T17:23:38.511Z"
+    },
+    {
+        "id": "ac3412b9-06ce-4760-ad2d-e83c29a94304",
+        "supplierId": "17020827-ba6a-4bc2-acaa-c37d25afa96a",
+        "supplierName": "islem",
+        "waterType": "Recycled Water",
+        "availableQuantity": 1000,
+        "waterQuality": "Tertiary Treated",
+        "technicalCharacteristics": "7",
+        "location": "tunisia",
+        "pricePerM3": 1000,
+        "transportationCost": 40,
+        "createdAt": "2026-11-07T18:15:31.352Z"
+    },
+    {
+        "id": "4eea5361-c826-48f7-82e6-fc83c601e3da",
+        "supplierId": "24154608-efe9-46aa-a141-4c2ee5e032f1",
+        "supplierName": "maha",
+        "waterType": "Recycled Water",
+        "availableQuantity": 5000,
+        "waterQuality": "Tertiary Treated",
+        "ph": 7.2,
+        "tds": 300,
+        "conductivity": 600,
+        "location": "beja",
+        "pricePerM3": 1000,
+        "transportationCost": 40,
+        "createdAt": "2026-11-07T18:59:36.961Z"
+    },
+    {
+        "id": "17dc6b77-2dda-47d0-8587-c996c250b831",
+        "supplierId": "24154608-efe9-46aa-a141-4c2ee5e032f1",
+        "supplierName": "maha",
+        "waterType": "Recycled Water",
+        "availableQuantity": 1000,
+        "waterQuality": "Tertiary Treated",
+        "ph": 7.2,
+        "tds": 300,
+        "conductivity": 600,
+        "location": "béja",
+        "pricePerM3": 1000,
+        "transportationCost": 30,
+        "createdAt": "2026-11-07T19:05:22.598Z"
+    },
+    {
+        "id": "07f21b94-0dd1-4b06-9255-e26a9afd051e",
+        "supplierId": "24154608-efe9-46aa-a141-4c2ee5e032f1",
+        "supplierName": "maha",
+        "waterType": "Recycled Water",
+        "availableQuantity": 50000,
+        "waterQuality": "Tertiary Treated",
+        "ph": 7.2,
+        "tds": 300,
+        "conductivity": 600,
+        "location": "beja",
+        "pricePerM3": 500,
+        "transportationCost": 20,
+        "createdAt": "2026-11-08T14:39:00.801Z",
+        "hedera": {
+            "transactionId": "0.0.11357556@1794148736.818132045",
+            "sequenceNumber": "4"
+        },
+        "hederaTopicUrl": "https://hashscan.io/testnet/topic/0.0.11365053"
+    },
+    {
+        "id": "6aef8a74-9ab7-498a-9437-561bc17ce802",
+        "supplierId": "24154608-efe9-46aa-a141-4c2ee5e032f1",
+        "supplierName": "maha",
+        "waterType": "Recycled Water",
+        "availableQuantity": 5000,
+        "waterQuality": "Tertiary Treated",
+        "ph": 7.2,
+        "tds": 300,
+        "conductivity": 600,
+        "location": "beja",
+        "pricePerM3": 500,
+        "transportationCost": 30,
+        "createdAt": "2026-11-08T23:17:31.750Z",
+        "hedera": {
+            "transactionId": "0.0.11357556@1794179848.001702653",
+            "sequenceNumber": "10"
+        },
+        "hederaTopicUrl": "https://hashscan.io/testnet/topic/0.0.11365053"
+    },
+    {
+        "id": "e9749af1-1880-4f37-b0e3-bb01f10a85f9",
+        "supplierId": "24154608-efe9-46aa-a141-4c2ee5e032f1",
+        "supplierName": "maha",
+        "waterType": "Recycled Water",
+        "availableQuantity": 10000,
+        "waterQuality": "Tertiary Treated",
+        "ph": 7.2,
+        "tds": 300,
+        "conductivity": 600,
+        "location": "beja",
+        "pricePerM3": 500,
+        "transportationCost": 30,
+        "createdAt": "2026-11-09T12:17:18.816Z",
+        "hedera": {
+            "transactionId": "0.0.11357556@1794226630.885985464",
+            "sequenceNumber": "13"
+        },
+        "hederaTopicUrl": "https://hashscan.io/testnet/topic/0.0.11365053"
+    },
+    {
+        "id": "c60b5eb2-6b64-4e07-ab6e-0f031f8afa1c",
+        "supplierId": "4f129780-b018-45f5-81cd-25b371aa4d0a",
+        "supplierName": "onas",
+        "waterType": "Recycled Water",
+        "availableQuantity": 100000,
+        "waterQuality": "Tertiary Treated",
+        "ph": 7.2,
+        "tds": 299.82,
+        "conductivity": 600,
+        "location": "tunisia",
+        "pricePerM3": 300,
+        "transportationCost": 30,
+        "createdAt": "2026-11-10T16:07:25.280Z",
+        "hedera": {
+            "transactionId": "0.0.11357556@1794326837.885714573",
+            "sequenceNumber": "14"
+        },
+        "hederaTopicUrl": "https://hashscan.io/testnet/topic/0.0.11365053"
+    }
+]

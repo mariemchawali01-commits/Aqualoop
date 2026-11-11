@@ -1,0 +1,62 @@
+[
+    {
+        "id": "1684b7eb-5a22-4653-9e00-5b46fab71fe6",
+        "offerId": "07f21b94-0dd1-4b06-9255-e26a9afd051e",
+        "requestId": "47d46c42-b4d6-47e2-826e-9171b40f8839",
+        "supplierId": "24154608-efe9-46aa-a141-4c2ee5e032f1",
+        "supplierName": "maha",
+        "buyerId": "1fa32049-d530-4055-8505-bd3a88e01527",
+        "buyerName": "chayma",
+        "quantity": 1000,
+        "pricePerM3": 500,
+        "transportationCost": 20,
+        "estimatedTotal": 500020,
+        "status": "Agreed",
+        "createdAt": "2026-11-08T22:34:05.144Z",
+        "hedera": {
+            "transactionId": "0.0.11357556@1794177240.887763747",
+            "sequenceNumber": "9"
+        },
+        "hederaTopicUrl": "https://hashscan.io/testnet/topic/0.0.11365053"
+    },
+    {
+        "id": "bb44a087-067f-45c9-a0c9-5422329103b1",
+        "offerId": "6aef8a74-9ab7-498a-9437-561bc17ce802",
+        "requestId": "6884b640-1d37-4039-b00e-d37ebd13ad96",
+        "supplierId": "24154608-efe9-46aa-a141-4c2ee5e032f1",
+        "supplierName": "maha",
+        "buyerId": "1fa32049-d530-4055-8505-bd3a88e01527",
+        "buyerName": "chayma",
+        "quantity": 1000,
+        "pricePerM3": 500,
+        "transportationCost": 30,
+        "estimatedTotal": 500030,
+        "status": "Agreed",
+        "createdAt": "2026-11-08T23:19:35.200Z",
+        "hedera": {
+            "transactionId": "0.0.11357556@1794179969.899275669",
+            "sequenceNumber": "12"
+        },
+        "hederaTopicUrl": "https://hashscan.io/testnet/topic/0.0.11365053"
+    },
+    {
+        "id": "46ba71e7-312f-4c13-ac70-5340ca3f1e25",
+        "offerId": "c60b5eb2-6b64-4e07-ab6e-0f031f8afa1c",
+        "requestId": "a866ec83-b104-48ce-b2ce-0a76207ee41a",
+        "supplierId": "4f129780-b018-45f5-81cd-25b371aa4d0a",
+        "supplierName": "onas",
+        "buyerId": "b1896e38-50c0-46f9-8887-4c1a89698ee7",
+        "buyerName": "oniverse",
+        "quantity": 1000,
+        "pricePerM3": 300,
+        "transportationCost": 30,
+        "estimatedTotal": 300030,
+        "status": "Agreed",
+        "createdAt": "2026-11-10T16:19:53.601Z",
+        "hedera": {
+            "transactionId": "0.0.11357556@1794327588.474878531",
+            "sequenceNumber": "16"
+        },
+        "hederaTopicUrl": "https://hashscan.io/testnet/topic/0.0.11365053"
+    }
+]

@@ -1,0 +1,145 @@
+[
+    {
+        "id": "a9426184-9a3c-4fdf-9308-3022a094b123",
+        "companyName": "isan",
+        "email": "isanpro@gmail.com",
+        "passwordHash": "30e98a11ea3256a7b44cbb9986e672e24b214115645e617f5f10e9490bc835dfeadd044dbeadc7320fdcb04645d35ff76265f6dabac70c20ab8520bae3ba9a54",
+        "passwordSalt": "798715c49b8f52904b286f569e944050",
+        "location": "tunisia",
+        "industryType": "Water Treatment",
+        "accountType": "Water Supplier",
+        "createdAt": "2026-11-07T12:33:06.811Z"
+    },
+    {
+        "id": "dfa85443-27ae-439d-93c4-a92e1e6d84ea",
+        "companyName": "datacentre",
+        "email": "datacentreboussalem@gmail.com",
+        "passwordHash": "ff7144e8aa8fd69d2e58ab2938aa61284abcac19567359aebfb110911ec3489d733cc6aa69e2fdfed9d8b4d97fe0285277a1b57c596eeacaee4a08013722f0b4",
+        "passwordSalt": "69bb601c237766be4c84f7a9f88ee2bb",
+        "location": "boussalem",
+        "industryType": "Data Center",
+        "accountType": "Water Buyer",
+        "createdAt": "2026-11-07T12:53:59.778Z"
+    },
+    {
+        "id": "fd79f072-e598-4488-a257-3b808c9ff77d",
+        "companyName": "waterbousalem",
+        "email": "waterboussalem@gmail.com",
+        "passwordHash": "9f13b3564e97a89f9f0f2054cfdff734b9c784ef7c12eabef7549f09e0a8a80029836406010cb1a9bf1a2bef16183010f8ee24cb9cc79358f2f18c16bf9b2517",
+        "passwordSalt": "3ac3d99241da9f3ebca8b499b60e8c5a",
+        "location": "boussalem",
+        "industryType": "Water Treatment",
+        "accountType": "Water Supplier",
+        "createdAt": "2026-11-07T12:55:40.409Z"
+    },
+    {
+        "id": "9a07b102-5d51-44dd-8e95-277d5cd3cf6a",
+        "companyName": "mariem",
+        "email": "mariem@gmail.com",
+        "passwordHash": "b32253a8dc0a0ff45fd0bc2068204cfa2a48aecde97cdb0fda9d53f7d631dfe3352a033b3813a385eaacfd827506a872e7b849c36e6d79c1a35e6c3198a30f55",
+        "passwordSalt": "a402b301d371e93ae7052153b838618b",
+        "location": "boussalem",
+        "industryType": "Agriculture",
+        "accountType": "Water Buyer",
+        "createdAt": "2026-11-07T13:23:42.227Z"
+    },
+    {
+        "id": "c26f63e6-2f5c-4960-884b-eaeb11b5b0c4",
+        "companyName": "marwa",
+        "email": "marwa@gmail.com",
+        "passwordHash": "2e7c6ef53645953ef0c94862088822f04741442f66341f4c84bf6ddf8dd55776396520d52ecf22de2072d43cac96b6e41b027f5d93d7caacd9d85aeb7f1a051f",
+        "passwordSalt": "2ca0a97dffd5e18fe14df61b56fdcb28",
+        "location": "boussalem",
+        "industryType": "Water Treatment",
+        "accountType": "Water Supplier",
+        "createdAt": "2026-11-07T13:27:48.210Z"
+    },
+    {
+        "id": "9505edbf-2fd2-4555-b957-321f51697ac2",
+        "companyName": "fatma",
+        "email": "fatma@gmail.com",
+        "passwordHash": "d042e0a357563ea26c4a966790afeb8adb7e3116177977fc280e884b24986bea6b19fb074ea72ce0b36d01e17dc41693010a52216df5801cd9140ebf50e0507a",
+        "passwordSalt": "0036d8a16ec92dcefe4ee1aa7dab0dc6",
+        "location": "boussalem",
+        "industryType": "Agriculture",
+        "accountType": "Water Buyer",
+        "createdAt": "2026-11-07T13:39:57.845Z"
+    },
+    {
+        "id": "0767c0f2-c43d-43c4-b1cb-38b53efd78ad",
+        "companyName": "mohamed",
+        "email": "mohamed@gmail.com",
+        "passwordHash": "ca0d65c23c93204f09d3f843c552f111534474b38aafcf1b5abd142b010a978f19eee7d46e3fe7d0d2c0c1ba2aa04e33d3749889735dcb44ec7169b01fe6ef33",
+        "passwordSalt": "9be4c7f3451b4e093ad92d55d86e1b27",
+        "location": "boussalem",
+        "industryType": "Data Center",
+        "accountType": "Water Buyer",
+        "createdAt": "2026-11-07T17:20:50.120Z"
+    },
+    {
+        "id": "6474ef1a-a552-4f28-b631-69d5b25be6e4",
+        "companyName": "fathi",
+        "email": "fathi@gmail.com",
+        "passwordHash": "8a853cbac1f4ed1a2201805f464087efd3f429ec72515a04ccb321339236b8d7a00cafcd9b068a168799103d8f90ff05193bf9dd04290965550bb4971960b0c0",
+        "passwordSalt": "bf72b7beb0f0ba0c9749ff3db8c95039",
+        "location": "boussalem",
+        "industryType": "Data Center",
+        "accountType": "Water Supplier",
+        "createdAt": "2026-11-07T17:22:07.804Z"
+    },
+    {
+        "id": "1fa32049-d530-4055-8505-bd3a88e01527",
+        "companyName": "chayma",
+        "email": "chayma@gmail.com",
+        "passwordHash": "8d503ec4e8ff4e8ee777fb2877ca65ad59a9588199a733b9ec11bc52a71af69517c2463df8941d1408fc7554f220f5c3ca2b575149cb9cd67a3ea28bc6d098a9",
+        "passwordSalt": "7bc9368427f00f82c48ce001272685e6",
+        "location": "tunisia",
+        "industryType": "Data Center",
+        "accountType": "Water Buyer",
+        "createdAt": "2026-11-07T17:40:29.295Z"
+    },
+    {
+        "id": "17020827-ba6a-4bc2-acaa-c37d25afa96a",
+        "companyName": "islem",
+        "email": "islem@gmail.com",
+        "passwordHash": "bc65af89137bc49f4012fe2ed8f0c75202eb8e27c8d0a3db2ef8a792c300e17fa03ffb717aa0a2115113255631d8912af380abbf4b3743bdb71f945874195298",
+        "passwordSalt": "832eef55c3eaecef18daaa0a61f137cc",
+        "location": "tunisia",
+        "industryType": "Water Treatment",
+        "accountType": "Water Supplier",
+        "createdAt": "2026-11-07T18:14:24.303Z"
+    },
+    {
+        "id": "24154608-efe9-46aa-a141-4c2ee5e032f1",
+        "companyName": "maha",
+        "email": "maha@gmail.com",
+        "passwordHash": "952204082bf98ba5386a084cf1d6223ce66e71159a267e029c585e7c7096841863370ea7bddef79c2ea62e6d1b5311fc253041433bc981c8c0cdb4d413a70cc8",
+        "passwordSalt": "5ac7886c4095e13b44ad451f0d7c6765",
+        "location": "beja",
+        "industryType": "Water Treatment",
+        "accountType": "Water Supplier",
+        "createdAt": "2026-11-07T18:58:26.427Z"
+    },
+    {
+        "id": "4f129780-b018-45f5-81cd-25b371aa4d0a",
+        "companyName": "onas",
+        "email": "onastunisia@gmail.com",
+        "passwordHash": "d4a7746289d15eab5b8a982e37bd8efc89b2c42555a8db8a439eee997ade9f3d5572a0d6ee7f4e94501197ac8442c9a684a22a0bd88005d235fe12930723141d",
+        "passwordSalt": "3d6a1c1764e37cbef43cc4ce1934806e",
+        "location": "tunisia",
+        "industryType": "Water Treatment",
+        "accountType": "Water Supplier",
+        "createdAt": "2026-11-10T16:06:31.826Z"
+    },
+    {
+        "id": "b1896e38-50c0-46f9-8887-4c1a89698ee7",
+        "companyName": "oniverse",
+        "email": "oniversetunisia@gmail.com",
+        "passwordHash": "2c150e474eaa48c6df412621c1d64ecddbda3c3919d00b0204cc6014a06efd2dbfbddfe72ebaab94cc7254c98bb754a6712176924eb73ed256966b4603436590",
+        "passwordSalt": "ddd2400d116b558c5f6d47233e615319",
+        "location": "tunisia",
+        "industryType": "Industry",
+        "accountType": "Water Buyer",
+        "createdAt": "2026-11-10T16:12:49.811Z"
+    }
+]
