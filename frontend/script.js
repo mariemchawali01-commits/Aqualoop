@@ -1026,6 +1026,30 @@ async function loadBuyerMatches() {
             addParagraph(card, "Transportation check: " + match.criteria.transportation);
 
             addParagraph(card, "Hedera check: " + match.criteria.hedera);
+                        if (match.certificate) {
+                addParagraph(
+                    card,
+                    "Laboratory certificate: " + match.certificate.certificateId
+                );
+
+                addParagraph(
+                    card,
+                    "Issued by: " + match.certificate.labName +
+                    " (analysis date: " + match.certificate.analysisDate + ")"
+                );
+
+                addParagraph(
+                    card,
+                    "Laboratory measurements - BOD5: " + match.certificate.bod5 +
+                    " mg/L | COD: " + match.certificate.cod +
+                    " mg/L | TSS: " + match.certificate.tss + " mg/L"
+                );
+
+                addHederaProof(card, {
+                    hedera: match.certificate.hedera,
+                    hederaTopicUrl: match.certificate.hederaTopicUrl
+                });
+            }
 
             const warning = document.createElement("p");
             warning.textContent =

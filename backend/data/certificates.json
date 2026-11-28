@@ -1,0 +1,53 @@
+[
+    {
+        "certificateId": "CERT-1795336849149",
+        "labId": "LAB-001",
+        "offerId": "ac3412b9-06ce-4760-ad2d-e83c29a94304",
+        "analysisDate": "2026-11-22",
+        "ph": 7.2,
+        "tds": 300,
+        "conductivity": 600,
+        "bod5": 20,
+        "cod": 70,
+        "tss": 15,
+        "signature": "e3ccf44998bbced5efc15500641b7bf633067ee1031bd1f1795ccd85b6fb92db09f8dae35dcfc627016277c695ca7bf381bfc4ad012855374b520ce97b7822a0",
+        "hedera": {
+            "transactionId": "0.0.11357556@1795336844.317548784",
+            "sequenceNumber": "17"
+        }
+    },
+    {
+        "certificateId": "CERT-1795337778935",
+        "labId": "LAB-001",
+        "offerId": "ac3412b9-06ce-4760-ad2d-e83c29a94304",
+        "analysisDate": "2026-11-22",
+        "ph": 7.2,
+        "tds": 300,
+        "conductivity": 600,
+        "bod5": 20,
+        "cod": 70,
+        "tss": 15,
+        "signature": "69cb57bb30af3e4b46f8a3a1a7b9f18b7a37469814f3d973b50c2135544ecc0341c6851f9ceffb1ea0651256b601a341816cbe4ca432ac660b68d5d90cc1e155",
+        "hedera": {
+            "transactionId": "0.0.11357556@1795337774.245791298",
+            "sequenceNumber": "18"
+        }
+    },
+    {
+        "certificateId": "CERT-1795833689255",
+        "labId": "LAB-001",
+        "offerId": "07f21b94-0dd1-4b06-9255-e26a9afd051e",
+        "analysisDate": "2026-11-28",
+        "ph": 7.2,
+        "tds": 300,
+        "conductivity": 600,
+        "bod5": 20,
+        "cod": 70,
+        "tss": 15,
+        "signature": "da72455174d956d9fce372f2a5149a4b2b0ff5ed5e7d49e41020515e4189c53523f40cf01d3d08814b0b4f50f8fdefa43ce2b3ec2660eb43bd05520e2fa5e2cd",
+        "hedera": {
+            "transactionId": "0.0.11357556@1795833683.742715154",
+            "sequenceNumber": "21"
+        }
+    }
+]

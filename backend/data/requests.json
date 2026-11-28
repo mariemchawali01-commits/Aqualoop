@@ -31,13 +31,13 @@
         "maximumTds": 500,
         "maximumConductivity": 1000,
         "location": "tunisia",
-        "maximumPricePerM3": 300,
+        "maximumPricePerM3": 600,
         "maximumTransportationCost": 30,
         "createdAt": "2026-11-10T16:19:02.002Z",
-        "updatedAt": "2026-11-10T16:19:02.002Z",
+        "updatedAt": "2026-11-28T06:32:33.597Z",
         "hedera": {
-            "transactionId": "0.0.11357556@1794327534.923839992",
-            "sequenceNumber": "15"
+            "transactionId": "0.0.11357556@1795847548.545630244",
+            "sequenceNumber": "27"
         },
         "hederaTopicUrl": "https://hashscan.io/testnet/topic/0.0.11365053"
     }

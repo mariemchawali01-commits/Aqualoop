@@ -1,5 +1,6 @@
 require("dotenv").config();
 const { recordOnHedera, isVerifiedOnHedera } = require("./hedera");
+const { verifyCertificate } = require("./lab");
 
 const express = require("express");
 const path = require("path");
@@ -249,7 +250,31 @@ function checkTechnicalCompatibility(offer, request) {
     };
 }
 
-// Same mandatory criteria as the matching system (without the Hedera check).
+// Laboratory measurements (BOD5, COD, TSS) against the optional buyer limits.
+// A limit is only checked if the buyer has defined it.
+
+function getCertificateLimitFailures(certificate, request) {
+    const limits = [
+        ["bod5", "maximumBod5", "BOD5"],
+        ["cod", "maximumCod", "COD"],
+        ["tss", "maximumTss", "TSS"]
+    ];
+
+    const failed = [];
+
+    limits.forEach(([measure, limit, label]) => {
+        if (
+            isValidNumber(request[limit], true) &&
+            Number(certificate[measure]) > Number(request[limit])
+        ) {
+            failed.push(label);
+        }
+    });
+
+    return failed;
+}
+
+// Same mandatory criteria as the matching system (without the Hedera checks).
 // Used to make sure an offer still satisfies the request before a deal is made.
 
 const qualityLevels = {
@@ -924,8 +949,28 @@ app.post("/api/deals", async (req, res) => {
             });
         }
 
-        // The offer must still satisfy the buyer request.
-        const failedCriteria = getFailedCriteria(offer, request);
+        // The offer must have a valid laboratory certificate.
+        const certificate = await verifyCertificate(offer);
+
+        if (!certificate) {
+            return res.status(400).json({
+                message: "This offer has no valid laboratory certificate."
+            });
+        }
+
+        // The offer must still satisfy the buyer request,
+        // using the laboratory measurements.
+        const measuredOffer = {
+            ...offer,
+            ph: certificate.ph,
+            tds: certificate.tds,
+            conductivity: certificate.conductivity
+        };
+
+        const failedCriteria = [
+            ...getFailedCriteria(measuredOffer, request),
+            ...getCertificateLimitFailures(certificate, request)
+        ];
 
         if (failedCriteria.length > 0) {
             return res.status(400).json({
@@ -941,6 +986,7 @@ app.post("/api/deals", async (req, res) => {
             id: crypto.randomUUID(),
             offerId: offer.id,
             requestId: request.id,
+            certificateId: certificate.certificateId,
             supplierId: offer.supplierId,
             supplierName: offer.supplierName,
             buyerId: company.id,
@@ -1070,6 +1116,15 @@ app.get("/api/matches", async (req, res) => {
             })
         );
 
+        // Vérification des certificats de laboratoire (signature + Hedera)
+        const certificates = {};
+
+        await Promise.all(
+            offers.map(async offer => {
+                certificates[offer.id] = await verifyCertificate(offer);
+            })
+        );
+
         const matches = [];
         const rejectedOffers = [];
 
@@ -1082,7 +1137,19 @@ app.get("/api/matches", async (req, res) => {
                 Number(offer.availableQuantity) >=
                 Number(request.requiredQuantity);
 
-            const technical = checkTechnicalCompatibility(offer, request);
+            const certificate = certificates[offer.id];
+
+            // Technical values come from the laboratory certificate (not from the supplier)
+            const measuredOffer = certificate
+                ? {
+                    ...offer,
+                    ph: certificate.ph,
+                    tds: certificate.tds,
+                    conductivity: certificate.conductivity
+                }
+                : offer;
+
+            const technical = checkTechnicalCompatibility(measuredOffer, request);
 
             const priceWithinBudget =
                 Number(offer.pricePerM3) <=
@@ -1106,6 +1173,14 @@ app.get("/api/matches", async (req, res) => {
             if (!transportWithinBudget) failedCriteria.push("Transportation cost");
             if (!verifiedOffers[offer.id]) failedCriteria.push("Hedera verification");
 
+            if (!certificate) {
+                failedCriteria.push("Laboratory certificate");
+            } else {
+                failedCriteria.push(
+                    ...getCertificateLimitFailures(certificate, request)
+                );
+            }
+
             const isPotentialMatch = failedCriteria.length === 0;
 
             const commonResult = {
@@ -1119,9 +1194,9 @@ app.get("/api/matches", async (req, res) => {
                 waterQuality: offer.waterQuality,
                 requiredWaterQuality: request.requiredWaterQuality,
 
-                ph: offer.ph,
-                tds: offer.tds,
-                conductivity: offer.conductivity,
+                ph: measuredOffer.ph,
+                tds: measuredOffer.tds,
+                conductivity: measuredOffer.conductivity,
 
                 minimumPh: request.minimumPh,
                 maximumPh: request.maximumPh,
@@ -1156,6 +1231,21 @@ app.get("/api/matches", async (req, res) => {
                         ? "Verified on Hedera"
                         : "Not verified on Hedera"
                 },
+
+                certificate: certificate
+                    ? {
+                        certificateId: certificate.certificateId,
+                        labName: certificate.labName,
+                        analysisDate: certificate.analysisDate,
+                        bod5: certificate.bod5,
+                        cod: certificate.cod,
+                        tss: certificate.tss,
+                        hedera: certificate.hedera,
+                        hederaTopicUrl:
+                            "https://hashscan.io/testnet/topic/" +
+                            process.env.HEDERA_TOPIC_ID
+                    }
+                    : null,
 
                 failedCriteria,
                 createdAt: offer.createdAt
